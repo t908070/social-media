@@ -1,0 +1,28 @@
+.loader {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  gap: 1rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.loader__spinner {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 6px solid rgba(99, 102, 241, 0.3);
+  border-top-color: rgba(99, 102, 241, 1);
+  animation: spin 1s linear infinite;
+}
+
+.loader__text {
+  font-size: 0.95rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
