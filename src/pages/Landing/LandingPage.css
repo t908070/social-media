@@ -1,0 +1,40 @@
+
+.landing-page {
+  color: #ffffff;
+}
+
+.landing-page .card-body {
+  display: grid;
+  gap: 1rem;
+}
+
+.landing-page .alert {
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+
+.landing-page .alert-danger {
+  background: rgba(248, 113, 113, 0.18);
+  border-color: rgba(248, 113, 113, 0.4);
+  color: rgba(248, 113, 113, 0.95);
+}
+
+.landing-page .alert-warning {
+  background: rgba(251, 191, 36, 0.22);
+  border-color: rgba(251, 191, 36, 0.4);
+  color: rgba(251, 191, 36, 0.98);
+}
+
+.landing-page .btn-primary {
+  background: linear-gradient(135deg, #6366f1 0%, #22d3ee 50%, #34d399 100%);
+}
+
+.landing-page .btn-success {
+  background: rgba(16, 185, 129, 0.9);
+}
+
+.landing-page .btn-primary:hover,
+.landing-page .btn-success:hover {
+  opacity: 0.95;
+}
+

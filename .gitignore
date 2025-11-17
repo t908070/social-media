@@ -40,4 +40,3 @@ build
 *.spec.js.snap
 junit-report.xml
 cookie.txt
-
